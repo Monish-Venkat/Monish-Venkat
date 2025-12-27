@@ -60,28 +60,28 @@
 
 ### Custocare – Automated Customer Support System
 **Tech:** Flask, React, ML, PostgreSQL  
-- End‑to‑end platform that reads customer emails/WhatsApp messages and classifies issues using ML for faster triage. [file:39]  
-- Secure REST APIs with Flask‑JWT, scalable ticket tracking, and automated status notifications to reduce manual support work. [file:39]  
+- End‑to‑end platform that reads customer emails/WhatsApp messages and classifies issues using ML for faster triage.  
+- Secure REST APIs with Flask‑JWT, scalable ticket tracking, and automated status notifications to reduce manual support work.  
 
 ### IPL Win Predictor Website
 **Tech:** React, TypeScript, Tailwind CSS, shadcn‑ui  
-- Predicts IPL match outcomes using historical data, venue stats, team form, and player performance. [file:39]  
-- Modern responsive UI and smooth deployment on Vercel for easy access and sharing. [file:39]  
+- Predicts IPL match outcomes using historical data, venue stats, team form, and player performance. 
+- Modern responsive UI and smooth deployment on Vercel for easy access and sharing. 
 
 ### House Price Predictor Website
 **Tech:** Python, scikit‑learn, Flask, HTML, CSS, JavaScript  
-- Regression‑based ML web app to estimate home prices from key property features. [file:39]  
-- Model trained with scikit‑learn and exposed via Flask backend with a responsive frontend. [file:39]  
+- Regression‑based ML web app to estimate home prices from key property features.  
+- Model trained with scikit‑learn and exposed via Flask backend with a responsive frontend. 
 
 ### Book Recommender System
 **Tech:** Python, scikit‑learn, Streamlit, Pandas  
-- Recommendation engine using collaborative filtering and popularity‑based methods to suggest books. [file:39]  
-- Interactive Streamlit interface for quick, personalized recommendations. [file:39]  
+- Recommendation engine using collaborative filtering and popularity‑based methods to suggest books.   
+- Interactive Streamlit interface for quick, personalized recommendations. 
 
 ### Bitcoin Candlestick Visualization
 **Tech:** Python, Jupyter, Plotly, CoinGecko API  
-- Fetches Bitcoin price data and visualizes interactive candlestick charts for trend analysis. [file:39]  
-- Exportable charts suitable for reports or dashboards. [file:39]  
+- Fetches Bitcoin price data and visualizes interactive candlestick charts for trend analysis.  
+- Exportable charts suitable for reports or dashboards.  
 
 ---
 
@@ -96,8 +96,8 @@
 
 ## 🏅 Achievements
 
-- 🥇 **1st Place – Quantum Hacks, NHCE (2025):** Won a 24‑hour state‑level hackathon for innovative problem‑solving and presentation. [file:39]  
-- 🎖️ **Finalist – Data Quest, UVCE (2025):** Reached finals for designing dynamic dashboards and insightful visualizations. [file:39]  
+- 🥇 **1st Place – Quantum Hacks, NHCE (2025):** Won a 24‑hour state‑level hackathon for innovative problem‑solving and presentation. 
+- 🎖️ **Finalist – Data Quest, UVCE (2025):** Reached finals for designing dynamic dashboards and insightful visualizations.  
 
 ---
 
